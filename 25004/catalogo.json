@@ -1,0 +1,164 @@
+{
+ "municipio": "25004",
+ "version": 2,
+ "capas": [
+  {
+   "id": "relieve",
+   "tipo": "raster-dem",
+   "encoding": "terrarium",
+   "minzoom": 9,
+   "maxzoom": 15,
+   "fuente": "INEGI, modelo digital de elevación de alta resolución, terreno, 5 m",
+   "fecha": "2023",
+   "licencia": "Términos de libre uso de la información del INEGI",
+   "archivos": [
+    {
+     "f": "relieve-1.pmtiles",
+     "b": [
+      -106.105957,
+      23.251441,
+      -106.00708,
+      23.311991
+     ],
+     "bytes": 2590189,
+     "sha256": "be10adb1f0418c77ae824836db87441fb98a8ea8c8d17cb584b718a4d03c5d4b"
+    }
+   ]
+  },
+  {
+   "id": "edificios",
+   "tipo": "vector",
+   "capa": "edificios",
+   "minzoom": 13,
+   "maxzoom": 15,
+   "atribucion": "Edificios: Overture Maps Foundation, OpenStreetMap, Google, Microsoft; altura: Google Open Buildings 2.5D (2023) e INEGI (2015)",
+   "fuente": "Overture Maps 2026-12-16.0; altura de Google Open Buildings 2.5D Temporal, 2023, y de INEGI",
+   "fecha": "2023",
+   "licencia": "ODbL 1.0",
+   "conteo": {
+    "sin altura": 2260,
+    "Google": 3912,
+    "INEGI": 28
+   },
+   "archivos": [
+    {
+     "f": "edificios-1.pmtiles",
+     "b": [
+      -106.12793,
+      23.241346,
+      -105.996094,
+      23.32208
+     ],
+     "bytes": 232840,
+     "sha256": "89363ae051266c27e7fd7dac64becd003f4c57d33f195a0e146ebd1a2363bb4a"
+    }
+   ]
+  },
+  {
+   "id": "arboles",
+   "tipo": "vector",
+   "capa": "arboles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "fuente": "INEGI: superficie menos terreno",
+   "fecha": "",
+   "nota": "Posición aproximada; la especie no está identificada",
+   "licencia": "Términos de libre uso de la información del INEGI",
+   "archivos": [
+    {
+     "f": "arboles-1.pmtiles",
+     "b": [
+      -106.094971,
+      23.261534,
+      -106.029053,
+      23.32208
+     ],
+     "bytes": 193088,
+     "sha256": "66faeb7e931c99fb8ffbfbfaf4fd02bcc88f9cb4310a62f7aada714982474404"
+    }
+   ]
+  },
+  {
+   "id": "expansion",
+   "tipo": "geojson",
+   "fuente": "Google Open Buildings 2.5D Temporal, 2016 y 2023",
+   "fecha": "2016 y 2023",
+   "licencia": "CC BY 4.0 u ODbL",
+   "resumen": {
+    "ha2016": 94.3,
+    "ha2023": 104.3,
+    "edif2016": 55.1,
+    "edif2023": 59.4
+   },
+   "archivos": [
+    {
+     "f": "expansion-1.json",
+     "b": [
+      -106.08999999999999,
+      23.265,
+      -106.04,
+      23.313
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aerea",
+   "tipo": "raster",
+   "minzoom": 10,
+   "maxzoom": 15,
+   "tam": 512,
+   "fuente": "Color: Copernicus Sentinel-2, 10 m, 15/12/2026. Detalle: ortofoto del INEGI 1:20 000, 1.5 a 2 m, 1993 a 1999",
+   "fecha": "15/12/2026",
+   "nota": "Color real reciente. El trazo fino procede de una ortofoto más antigua, así que las construcciones nuevas se ven con menos detalle.",
+   "licencia": "Contiene datos modificados de Copernicus Sentinel 2026; INEGI, términos de libre uso",
+   "archivos": [
+    {
+     "f": "aerea-1.pmtiles",
+     "b": [
+      -106.171875,
+      23.241346,
+      -105.820312,
+      23.563987
+     ],
+     "bytes": 674529,
+     "sha256": "4fe89421c9a02a091d4217572977e6c70f087372ffb41dd5eb83da3199c7233e"
+    }
+   ]
+  },
+  {
+   "id": "calor",
+   "tipo": "imagen",
+   "fuente": "Landsat 8, banda térmica 10, mediana de 6 escenas de abril a junio",
+   "fecha": "2017 a 2020",
+   "escenas": [
+    "20170416",
+    "20180419",
+    "20200424",
+    "20200510",
+    "20190508",
+    "20170619"
+   ],
+   "mediana": 43.1,
+   "licencia": "Dominio público, USGS",
+   "archivos": [
+    {
+     "f": "calor-1.webp",
+     "b": [
+      -106.08999999999999,
+      23.265,
+      -106.04,
+      23.313
+     ]
+    }
+   ]
+  }
+ ],
+ "nombre": "Heroica Ciudad Concordia",
+ "caja": [
+  -106.08999999999999,
+  23.265,
+  -106.04,
+  23.313
+ ]
+}

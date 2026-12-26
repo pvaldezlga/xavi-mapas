@@ -1,0 +1,199 @@
+{
+ "municipio": "25",
+ "version": 1,
+ "nombre": "Sinaloa",
+ "capas": [
+  {
+   "id": "expansion",
+   "tipo": "raster",
+   "minzoom": 5,
+   "maxzoom": 12,
+   "tam": 512,
+   "fuente": "Potapov et al. (2022), Global Land Cover and Land Use Change, Universidad de Maryland (GLAD), 30 m",
+   "fecha": "2000 a 2020",
+   "licencia": "CC BY 4.0",
+   "archivos": [
+    {
+     "f": "expansion-1.pmtiles",
+     "b": [
+      -112.5,
+      21.943046,
+      -101.25,
+      31.952162
+     ],
+     "bytes": 5489140,
+     "sha256": "6315240191894cd5d88bdf946dd2f15e41a64406ef652d2a62fb5844407b1141"
+    }
+   ]
+  },
+  {
+   "id": "uso",
+   "tipo": "raster",
+   "minzoom": 5,
+   "maxzoom": 12,
+   "tam": 512,
+   "fuente": "Potapov et al. (2022), Global Land Cover and Land Use Change, Universidad de Maryland (GLAD), 30 m",
+   "fecha": "2020 y 2024",
+   "licencia": "CC BY 4.0",
+   "archivos": [
+    {
+     "f": "uso-1.pmtiles",
+     "b": [
+      -112.5,
+      21.943046,
+      -101.25,
+      31.952162
+     ],
+     "bytes": 16753518,
+     "sha256": "b356325f8e438ffc2d5308a8b45e19e1ec468f2c9f4922df74323a5d9e1f71c8"
+    }
+   ]
+  },
+  {
+   "id": "foto",
+   "tipo": "raster",
+   "minzoom": 5,
+   "maxzoom": 12,
+   "tam": 512,
+   "fuente": "Copernicus Sentinel-2, abril a diciembre de 2026",
+   "fecha": "2026",
+   "licencia": "Contiene datos modificados de Copernicus Sentinel 2026",
+   "archivos": [
+    {
+     "f": "foto-1.pmtiles",
+     "b": [
+      -112.5,
+      21.943046,
+      -101.25,
+      31.952162
+     ],
+     "bytes": 20242421,
+     "sha256": "eef21fe440cec753c7c7f52cfd0eb43032ccd15cae1ee0732ba65dbe9b594b0a"
+    },
+    {
+     "f": "foto-2.pmtiles",
+     "b": [
+      -108.28125,
+      23.241346,
+      -106.171875,
+      25.799891
+     ],
+     "bytes": 15758389,
+     "sha256": "871f2db7ee26e34c6d85c4b4f15fc65b9cceddba50f7d646d66b4f3676380c0a"
+    },
+    {
+     "f": "foto-3.pmtiles",
+     "b": [
+      -106.875,
+      21.943046,
+      -104.765625,
+      24.527135
+     ],
+     "bytes": 16604300,
+     "sha256": "99f6e5a8c49bc49a7f0abdf5b5ad3ef8e46f167bf77cc2dbeb7bc21a7f3eceef"
+    }
+   ]
+  },
+  {
+   "id": "manzanas",
+   "tipo": "vector",
+   "capas": [
+    "mza"
+   ],
+   "minzoom": 11,
+   "maxzoom": 14,
+   "fuente": "INEGI: Censo de Población y Vivienda 2020, Características del entorno urbano 2020, DENUE 2026 y Marco Geoestadístico 2020; Landsat 8; Sentinel-2",
+   "fecha": "2016 a 2026",
+   "licencia": "Términos de libre uso de la información del INEGI",
+   "archivos": [
+    {
+     "f": "manzanas-1.pmtiles",
+     "b": [
+      -109.335938,
+      22.43134,
+      -105.46875,
+      26.74561
+     ],
+     "bytes": 18545016,
+     "sha256": "b80afb6bb5eabea87acd33fd058d7bf5714f2312177bd41d17317c3a0f70f5bf"
+    }
+   ]
+  },
+  {
+   "id": "agebs",
+   "tipo": "vector",
+   "capas": [
+    "ageb"
+   ],
+   "minzoom": 7,
+   "maxzoom": 12,
+   "fuente": "INEGI: Censo 2020, DENUE 2026 y Marco Geoestadístico 2020",
+   "fecha": "2020 a 2026",
+   "licencia": "Términos de libre uso de la información del INEGI",
+   "archivos": [
+    {
+     "f": "agebs-1.pmtiles",
+     "b": [
+      -109.6875,
+      21.943046,
+      -104.0625,
+      27.059126
+     ],
+     "bytes": 1524526,
+     "sha256": "e196df42091e0707cd0fe9bf035dbb9443c7aae7455c2c549694239c514c0f80"
+    }
+   ]
+  },
+  {
+   "id": "calles",
+   "tipo": "vector",
+   "capas": [
+    "fte"
+   ],
+   "minzoom": 12,
+   "maxzoom": 14,
+   "fuente": "INEGI: Censo 2020, características del entorno urbano por frente de manzana",
+   "fecha": "2020",
+   "licencia": "Términos de libre uso de la información del INEGI",
+   "archivos": [
+    {
+     "f": "calles-1.pmtiles",
+     "b": [
+      -109.335938,
+      22.512557,
+      -105.556641,
+      26.74561
+     ],
+     "bytes": 7486174,
+     "sha256": "b1d8ea0b1c779f8cbfc205d88574df6e0516b62956557daf00262ddbccdce039"
+    }
+   ]
+  },
+  {
+   "id": "puntos",
+   "tipo": "vector",
+   "capas": [
+    "equ",
+    "den"
+   ],
+   "minzoom": 7,
+   "maxzoom": 14,
+   "fuente": "INEGI: Marco Geoestadístico 2020 y DENUE 2026",
+   "fecha": "2020 a 2026",
+   "licencia": "Términos de libre uso de la información del INEGI",
+   "archivos": [
+    {
+     "f": "puntos-1.pmtiles",
+     "b": [
+      -109.6875,
+      21.943046,
+      -104.0625,
+      27.059126
+     ],
+     "bytes": 5402812,
+     "sha256": "4d483915fea2cc4f9ffb73fcdb0fe23b0bdd084c1f0056c4e35e24ab3da44754"
+    }
+   ]
+  }
+ ]
+}

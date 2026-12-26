@@ -50,51 +50,6 @@
    ]
   },
   {
-   "id": "foto",
-   "tipo": "raster",
-   "minzoom": 5,
-   "maxzoom": 12,
-   "tam": 512,
-   "fuente": "Copernicus Sentinel-2, abril a diciembre de 2026",
-   "fecha": "2026",
-   "licencia": "Contiene datos modificados de Copernicus Sentinel 2026",
-   "archivos": [
-    {
-     "f": "foto-1.pmtiles",
-     "b": [
-      -112.5,
-      21.943046,
-      -101.25,
-      31.952162
-     ],
-     "bytes": 20242421,
-     "sha256": "eef21fe440cec753c7c7f52cfd0eb43032ccd15cae1ee0732ba65dbe9b594b0a"
-    },
-    {
-     "f": "foto-2.pmtiles",
-     "b": [
-      -108.28125,
-      23.241346,
-      -106.171875,
-      25.799891
-     ],
-     "bytes": 15758389,
-     "sha256": "871f2db7ee26e34c6d85c4b4f15fc65b9cceddba50f7d646d66b4f3676380c0a"
-    },
-    {
-     "f": "foto-3.pmtiles",
-     "b": [
-      -106.875,
-      21.943046,
-      -104.765625,
-      24.527135
-     ],
-     "bytes": 16604300,
-     "sha256": "99f6e5a8c49bc49a7f0abdf5b5ad3ef8e46f167bf77cc2dbeb7bc21a7f3eceef"
-    }
-   ]
-  },
-  {
    "id": "manzanas",
    "tipo": "vector",
    "capas": [
@@ -192,6 +147,51 @@
      ],
      "bytes": 5402812,
      "sha256": "4d483915fea2cc4f9ffb73fcdb0fe23b0bdd084c1f0056c4e35e24ab3da44754"
+    }
+   ]
+  },
+  {
+   "id": "foto",
+   "tipo": "raster",
+   "minzoom": 5,
+   "maxzoom": 12,
+   "tam": 512,
+   "fuente": "Copernicus Sentinel-2, noviembre y diciembre de 2024 a 2026",
+   "fecha": "2024 a 2026",
+   "licencia": "Contiene datos modificados de Copernicus Sentinel 2026",
+   "archivos": [
+    {
+     "f": "foto-1.pmtiles",
+     "b": [
+      -112.5,
+      21.943046,
+      -101.25,
+      31.952162
+     ],
+     "bytes": 19128903,
+     "sha256": "228de348a305e2c7976b8420ddd5329655af950eed2fe6490db40b18234988ad"
+    },
+    {
+     "f": "foto-2.pmtiles",
+     "b": [
+      -108.28125,
+      23.241346,
+      -106.171875,
+      25.799891
+     ],
+     "bytes": 15377604,
+     "sha256": "9c92f744400b59546d2d02c3226f018737d46cd4ddd410d527723efbb4be4158"
+    },
+    {
+     "f": "foto-3.pmtiles",
+     "b": [
+      -106.875,
+      21.943046,
+      -104.765625,
+      24.527135
+     ],
+     "bytes": 15917156,
+     "sha256": "0236e181cd525cb04831198a4e874f8e82f7f5e988ae265efa8b9a7e45d7aa8a"
     }
    ]
   }

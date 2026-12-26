@@ -1,6 +1,6 @@
 {
  "municipio": "25012",
- "version": 1,
+ "version": 2,
  "capas": [
   {
    "id": "relieve",
@@ -15,13 +15,13 @@
     {
      "f": "relieve-1.pmtiles",
      "b": [
-      -106.490479,
+      -106.501465,
       23.130257,
       -106.33667,
-      23.251441
+      23.372514
      ],
-     "bytes": 2522489,
-     "sha256": "8179a543251d9f7910a77d511172aec0ebfd62a07daa16a6af40003bcbecf777"
+     "bytes": 11333013,
+     "sha256": "ee41da30bcf6bbcf075e22ecc4eeca6bf65a082b05988412fd15bb22fc332c31"
     }
    ]
   },
@@ -36,12 +36,12 @@
    "fecha": "2015",
    "licencia": "ODbL 1.0",
    "conteo": {
-    "sin altura": 41491,
+    "sin altura": 41124,
     "Google": 125789,
-    "INEGI": 430,
+    "INEGI": 799,
     "Overture": 2,
     "descartado por menor de 9 m2": 2,
-    "Pisos por 3.5 m": 3
+    "Pisos por 3.5 m": 1
    },
    "archivos": [
     {
@@ -52,8 +52,93 @@
       -106.259766,
       23.362429
      ],
-     "bytes": 6849126,
-     "sha256": "fcb585b49720de4ad020ccd5dd4094a2ae767fe0a547821b7e870aa03f0f7eb8"
+     "bytes": 6833640,
+     "sha256": "70f46725e8c677fe53242024b4a7d4c8fb8008ab11c0addb08dfd80ae0b7febc"
+    }
+   ]
+  },
+  {
+   "id": "aerea",
+   "tipo": "raster",
+   "minzoom": 11,
+   "maxzoom": 16,
+   "tam": 512,
+   "fuente": "INEGI, ortofoto digital F13A35 y F13A45 1:10 000, 1 m, junio de 2005",
+   "fecha": "2005",
+   "nota": "Original en blanco y negro; el color es estimado por computadora",
+   "licencia": "Términos de libre uso de la información del INEGI",
+   "archivos": [
+    {
+     "f": "aerea-1.pmtiles",
+     "b": [
+      -106.523438,
+      23.079732,
+      -106.171875,
+      23.402765
+     ],
+     "bytes": 12906219,
+     "sha256": "bf9e9bbbb40e8de24c77772dec914ec20d702a702d7b4ea90b7324d66f4b49b2"
+    },
+    {
+     "f": "aerea-2.pmtiles",
+     "b": [
+      -106.435547,
+      23.32208,
+      -106.347656,
+      23.402765
+     ],
+     "bytes": 10567283,
+     "sha256": "dc743314e415f353a8ea9e0e12fb4d79a927fc36f3f27571006e8002027bde5e"
+    },
+    {
+     "f": "aerea-3.pmtiles",
+     "b": [
+      -106.435547,
+      23.241346,
+      -106.347656,
+      23.32208
+     ],
+     "bytes": 17477667,
+     "sha256": "fec897d974c160aab8977368019bc426ee385961480a5ac36d11805b7a5a792c"
+    },
+    {
+     "f": "aerea-4.pmtiles",
+     "b": [
+      -106.435547,
+      23.120154,
+      -106.303711,
+      23.402765
+     ],
+     "bytes": 18071212,
+     "sha256": "89b240d225cc27e84d69849830e31e952fb50482eddec723fdfba60672adae5d"
+    }
+   ]
+  },
+  {
+   "id": "arboles",
+   "tipo": "vector",
+   "capa": "arboles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "fuente": "INEGI: superficie menos terreno y ortofoto (2005)",
+   "fecha": "2005 y 2015",
+   "nota": "Posición aproximada; la especie no está identificada",
+   "licencia": "Términos de libre uso de la información del INEGI",
+   "conteo": {
+    "medidos": 186981,
+    "estimados": 91939
+   },
+   "archivos": [
+    {
+     "f": "arboles-1.pmtiles",
+     "b": [
+      -106.512451,
+      23.130257,
+      -106.325684,
+      23.382598
+     ],
+     "bytes": 1918097,
+     "sha256": "62f3d450fc6805207e734e26005703a165a8c9b351e1949b6fc910a2970ac9bf"
     }
    ]
   }

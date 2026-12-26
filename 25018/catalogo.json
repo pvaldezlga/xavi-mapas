@@ -1,0 +1,164 @@
+{
+ "municipio": "25018",
+ "version": 2,
+ "capas": [
+  {
+   "id": "relieve",
+   "tipo": "raster-dem",
+   "encoding": "terrarium",
+   "minzoom": 9,
+   "maxzoom": 15,
+   "fuente": "INEGI, modelo digital de elevación de alta resolución, terreno, 5 m",
+   "fecha": "2023",
+   "licencia": "Términos de libre uso de la información del INEGI",
+   "archivos": [
+    {
+     "f": "relieve-1.pmtiles",
+     "b": [
+      -107.611084,
+      24.627045,
+      -107.501221,
+      24.686952
+     ],
+     "bytes": 1157004,
+     "sha256": "8cfd6eef9d61b64d7a288669c21083edd17589892051f33ea549c011ec889cb6"
+    }
+   ]
+  },
+  {
+   "id": "edificios",
+   "tipo": "vector",
+   "capa": "edificios",
+   "minzoom": 13,
+   "maxzoom": 15,
+   "atribucion": "Edificios: Overture Maps Foundation, OpenStreetMap, Google, Microsoft; altura: Google Open Buildings 2.5D (2023) e INEGI (2015)",
+   "fuente": "Overture Maps 2026-12-16.0; altura de Google Open Buildings 2.5D Temporal, 2023, y de INEGI",
+   "fecha": "2023",
+   "licencia": "ODbL 1.0",
+   "conteo": {
+    "sin altura": 4990,
+    "Google": 10136,
+    "INEGI": 18
+   },
+   "archivos": [
+    {
+     "f": "edificios-1.pmtiles",
+     "b": [
+      -107.578125,
+      24.607069,
+      -107.490234,
+      24.686952
+     ],
+     "bytes": 550279,
+     "sha256": "9192b8b2b3b5178f3e40f6a0e0b2d423869a29ce562cc77d30abb387e13ddbbb"
+    }
+   ]
+  },
+  {
+   "id": "arboles",
+   "tipo": "vector",
+   "capa": "arboles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "fuente": "INEGI: superficie menos terreno",
+   "fecha": "",
+   "nota": "Posición aproximada; la especie no está identificada",
+   "licencia": "Términos de libre uso de la información del INEGI",
+   "archivos": [
+    {
+     "f": "arboles-1.pmtiles",
+     "b": [
+      -107.578125,
+      24.637031,
+      -107.501221,
+      24.686952
+     ],
+     "bytes": 9407,
+     "sha256": "84f5cc4ed9953919999b649c5d1d475461d2d3354164935d7886a11dd973b578"
+    }
+   ]
+  },
+  {
+   "id": "expansion",
+   "tipo": "geojson",
+   "fuente": "Google Open Buildings 2.5D Temporal, 2016 y 2023",
+   "fecha": "2016 y 2023",
+   "licencia": "CC BY 4.0 u ODbL",
+   "resumen": {
+    "ha2016": 247.1,
+    "ha2023": 282.5,
+    "edif2016": 150.0,
+    "edif2023": 139.4
+   },
+   "archivos": [
+    {
+     "f": "expansion-1.json",
+     "b": [
+      -107.571,
+      24.636,
+      -107.509,
+      24.679
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aerea",
+   "tipo": "raster",
+   "minzoom": 10,
+   "maxzoom": 16,
+   "tam": 512,
+   "fuente": "Color: Copernicus Sentinel-2, 10 m, 28/11/2026. Detalle: ortofoto del INEGI 1:10 000, 1 m, 2005",
+   "fecha": "28/11/2026",
+   "nota": "Color real reciente. El trazo fino procede de una ortofoto más antigua, así que las construcciones nuevas se ven con menos detalle.",
+   "licencia": "Contiene datos modificados de Copernicus Sentinel 2026; INEGI, términos de libre uso",
+   "archivos": [
+    {
+     "f": "aerea-1.pmtiles",
+     "b": [
+      -107.578125,
+      24.527135,
+      -107.226562,
+      24.846565
+     ],
+     "bytes": 3301057,
+     "sha256": "4d45febf7e1072a5b4602252789a7c7aa7d05aedf86fa9f5cc26eb181a7c394c"
+    }
+   ]
+  },
+  {
+   "id": "calor",
+   "tipo": "imagen",
+   "fuente": "Landsat 8, banda térmica 10, mediana de 6 escenas de abril a junio",
+   "fecha": "2016 a 2021",
+   "escenas": [
+    "20200517",
+    "20160522",
+    "20160420",
+    "20190515",
+    "20210418",
+    "20160404"
+   ],
+   "mediana": 35.5,
+   "licencia": "Dominio público, USGS",
+   "archivos": [
+    {
+     "f": "calor-1.webp",
+     "b": [
+      -107.571,
+      24.636,
+      -107.509,
+      24.679
+     ]
+    }
+   ]
+  }
+ ],
+ "nombre": "Licenciado Benito Juárez (Campo Gobierno)",
+ "caja": [
+  -107.571,
+  24.636,
+  -107.509,
+  24.679
+ ]
+}

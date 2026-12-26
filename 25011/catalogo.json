@@ -1,0 +1,164 @@
+{
+ "municipio": "25011",
+ "version": 2,
+ "capas": [
+  {
+   "id": "relieve",
+   "tipo": "raster-dem",
+   "encoding": "terrarium",
+   "minzoom": 9,
+   "maxzoom": 15,
+   "fuente": "INEGI, modelo digital de elevación de alta resolución, terreno, 5 m",
+   "fecha": "2023",
+   "licencia": "Términos de libre uso de la información del INEGI",
+   "archivos": [
+    {
+     "f": "relieve-1.pmtiles",
+     "b": [
+      -108.500977,
+      25.502785,
+      -108.446045,
+      25.621716
+     ],
+     "bytes": 1641046,
+     "sha256": "737ac07162708d59539d58b4e236b61bbd751b1383f95d17ab64083ef705ce22"
+    }
+   ]
+  },
+  {
+   "id": "edificios",
+   "tipo": "vector",
+   "capa": "edificios",
+   "minzoom": 13,
+   "maxzoom": 15,
+   "atribucion": "Edificios: Overture Maps Foundation, OpenStreetMap, Google, Microsoft; altura: Google Open Buildings 2.5D (2023) e INEGI (2015)",
+   "fuente": "Overture Maps 2026-12-16.0; altura de Google Open Buildings 2.5D Temporal, 2023, y de INEGI",
+   "fecha": "2023",
+   "licencia": "ODbL 1.0",
+   "conteo": {
+    "sin altura": 17652,
+    "Google": 26925,
+    "INEGI": 690
+   },
+   "archivos": [
+    {
+     "f": "edificios-1.pmtiles",
+     "b": [
+      -108.544922,
+      25.482951,
+      -108.413086,
+      25.641526
+     ],
+     "bytes": 1843040,
+     "sha256": "a0d45ab7d94368d011d75de2e5c6052ec19668af5271659e41a28da1709c29b3"
+    }
+   ]
+  },
+  {
+   "id": "arboles",
+   "tipo": "vector",
+   "capa": "arboles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "fuente": "INEGI: superficie menos terreno",
+   "fecha": "",
+   "nota": "Posición aproximada; la especie no está identificada",
+   "licencia": "Términos de libre uso de la información del INEGI",
+   "archivos": [
+    {
+     "f": "arboles-1.pmtiles",
+     "b": [
+      -108.511963,
+      25.5127,
+      -108.435059,
+      25.621716
+     ],
+     "bytes": 150550,
+     "sha256": "6cf9e552eaa7aacff6a1ccf8f4675de376131dc4f431abe262bc06ef31bc8b05"
+    }
+   ]
+  },
+  {
+   "id": "expansion",
+   "tipo": "geojson",
+   "fuente": "Google Open Buildings 2.5D Temporal, 2016 y 2023",
+   "fecha": "2016 y 2023",
+   "licencia": "CC BY 4.0 u ODbL",
+   "resumen": {
+    "ha2016": 956.1,
+    "ha2023": 1124.4,
+    "edif2016": 475.1,
+    "edif2023": 587.8
+   },
+   "archivos": [
+    {
+     "f": "expansion-1.json",
+     "b": [
+      -108.509,
+      25.523,
+      -108.436,
+      25.614
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aerea",
+   "tipo": "raster",
+   "minzoom": 10,
+   "maxzoom": 15,
+   "tam": 512,
+   "fuente": "Color: Copernicus Sentinel-2, 10 m, 10/12/2026. Detalle: ortofoto del INEGI 1:20 000, 1.5 a 2 m, 1993 a 1999",
+   "fecha": "10/12/2026",
+   "nota": "Color real reciente. El trazo fino procede de una ortofoto más antigua, así que las construcciones nuevas se ven con menos detalle.",
+   "licencia": "Contiene datos modificados de Copernicus Sentinel 2026; INEGI, términos de libre uso",
+   "archivos": [
+    {
+     "f": "aerea-1.pmtiles",
+     "b": [
+      -108.632812,
+      25.482951,
+      -108.28125,
+      25.799891
+     ],
+     "bytes": 2554076,
+     "sha256": "eafa09df31ea9f6cdee1564af5e9fe0802c229d623c66d79e1233d36cbe7e341"
+    }
+   ]
+  },
+  {
+   "id": "calor",
+   "tipo": "imagen",
+   "fuente": "Landsat 8, banda térmica 10, mediana de 6 escenas de abril a junio",
+   "fecha": "2016 a 2020",
+   "escenas": [
+    "20160427",
+    "20180519",
+    "20190522",
+    "20190623",
+    "20200422",
+    "20190506"
+   ],
+   "mediana": 37.7,
+   "licencia": "Dominio público, USGS",
+   "archivos": [
+    {
+     "f": "calor-1.webp",
+     "b": [
+      -108.509,
+      25.523,
+      -108.436,
+      25.614
+     ]
+    }
+   ]
+  }
+ ],
+ "nombre": "Guasave",
+ "caja": [
+  -108.509,
+  25.523,
+  -108.436,
+  25.614
+ ]
+}

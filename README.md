@@ -4,7 +4,7 @@ Ciudad y obra en un mismo mapa: eXploración, Arquitectura, Visor urbano e Ingen
 
 Visor 3D de 25 ciudades de Sinaloa de día y de noche, mapa del estado por municipio, indicadores urbanos, presión del agua, red eléctrica, reportes, paneles para arquitectos, constructores, estructuras, D.R.O. y valuadores, y carga de datos por Excel. Iniciativa académica independiente, gratuita y sin fines comerciales. No es un visor oficial y no sustituye la constancia de zonificación que expide el municipio.
 
-- `index.html`: aplicación, versión 0.3.0
+- `index.html`: aplicación, versión 0.3.1
 - `25/`: mapa del estado. `25001/` a `25018b/`: paquete de cada ciudad, con clave INEGI del municipio. Fuentes, fechas y licencias en `catalogo.json`
 - `indice.json`: lista de paquetes
 - `texturas/`: fotografías de materiales

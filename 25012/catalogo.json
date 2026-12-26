@@ -1,0 +1,61 @@
+{
+ "municipio": "25012",
+ "version": 1,
+ "capas": [
+  {
+   "id": "relieve",
+   "tipo": "raster-dem",
+   "encoding": "terrarium",
+   "minzoom": 9,
+   "maxzoom": 15,
+   "fuente": "INEGI, modelo digital de elevación de alta resolución, terreno, 5 m",
+   "fecha": "2015",
+   "licencia": "Términos de libre uso de la información del INEGI",
+   "archivos": [
+    {
+     "f": "relieve-1.pmtiles",
+     "b": [
+      -106.490479,
+      23.130257,
+      -106.33667,
+      23.251441
+     ],
+     "bytes": 2522489,
+     "sha256": "8179a543251d9f7910a77d511172aec0ebfd62a07daa16a6af40003bcbecf777"
+    }
+   ]
+  },
+  {
+   "id": "edificios",
+   "tipo": "vector",
+   "capa": "edificios",
+   "minzoom": 13,
+   "maxzoom": 15,
+   "atribucion": "Edificios: Overture Maps Foundation, OpenStreetMap, Google, Microsoft; altura: Google Open Buildings 2.5D (2023) e INEGI (2015)",
+   "fuente": "Overture Maps 2026-12-16.0; altura de Google Open Buildings 2.5D Temporal, 2023, y de INEGI",
+   "fecha": "2015",
+   "licencia": "ODbL 1.0",
+   "conteo": {
+    "sin altura": 41491,
+    "Google": 125789,
+    "INEGI": 430,
+    "Overture": 2,
+    "descartado por menor de 9 m2": 2,
+    "Pisos por 3.5 m": 3
+   },
+   "archivos": [
+    {
+     "f": "edificios-1.pmtiles",
+     "b": [
+      -106.523438,
+      23.079732,
+      -106.259766,
+      23.362429
+     ],
+     "bytes": 6849126,
+     "sha256": "fcb585b49720de4ad020ccd5dd4094a2ae767fe0a547821b7e870aa03f0f7eb8"
+    }
+   ]
+  }
+ ]
+}

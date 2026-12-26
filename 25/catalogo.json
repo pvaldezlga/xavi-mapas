@@ -75,31 +75,6 @@
    ]
   },
   {
-   "id": "agebs",
-   "tipo": "vector",
-   "capas": [
-    "ageb"
-   ],
-   "minzoom": 7,
-   "maxzoom": 12,
-   "fuente": "INEGI: Censo 2020, DENUE 2026 y Marco Geoestadístico 2020",
-   "fecha": "2020 a 2026",
-   "licencia": "Términos de libre uso de la información del INEGI",
-   "archivos": [
-    {
-     "f": "agebs-1.pmtiles",
-     "b": [
-      -109.6875,
-      21.943046,
-      -104.0625,
-      27.059126
-     ],
-     "bytes": 1524526,
-     "sha256": "e196df42091e0707cd0fe9bf035dbb9443c7aae7455c2c549694239c514c0f80"
-    }
-   ]
-  },
-  {
    "id": "calles",
    "tipo": "vector",
    "capas": [
@@ -192,6 +167,90 @@
      ],
      "bytes": 15917156,
      "sha256": "0236e181cd525cb04831198a4e874f8e82f7f5e988ae265efa8b9a7e45d7aa8a"
+    }
+   ]
+  },
+  {
+   "id": "planea",
+   "tipo": "vector",
+   "capas": [
+    "loc",
+    "inu",
+    "ser",
+    "hex",
+    "anp",
+    "cam",
+    "veg"
+   ],
+   "minzoom": 5,
+   "maxzoom": 11,
+   "fuente": "INEGI: Censo 2020, DENUE 2026, Red Nacional de Caminos 2026, Uso del Suelo y Vegetación serie VIII, Conjunto topográfico 1:50 000 2026, Agua, saneamiento y residuos 2025; OpenStreetMap vía Overture",
+   "fecha": "2020 a 2026",
+   "licencia": "Términos de libre uso de la información del INEGI; ODbL para OpenStreetMap",
+   "archivos": [
+    {
+     "f": "planea-1.pmtiles",
+     "b": [
+      -109.6,
+      22.3,
+      -105.3,
+      27.1
+     ],
+     "bytes": 9235506,
+     "sha256": "9432ed3c1be3281d087982562de29c620d00af63656129b9666e55cbaabe27b6"
+    }
+   ]
+  },
+  {
+   "id": "planeb",
+   "tipo": "vector",
+   "capas": [
+    "lad",
+    "cos",
+    "col",
+    "cic"
+   ],
+   "minzoom": 8,
+   "maxzoom": 13,
+   "fuente": "INEGI: relieve 1:10 000 y Delimitación de colonias 2026; OpenStreetMap vía Overture",
+   "fecha": "2020 a 2026",
+   "licencia": "Términos de libre uso de la información del INEGI; ODbL para OpenStreetMap",
+   "archivos": [
+    {
+     "f": "planeb-1.pmtiles",
+     "b": [
+      -109.6,
+      22.3,
+      -105.3,
+      27.1
+     ],
+     "bytes": 1471712,
+     "sha256": "b3b511f7ad29a08c75931b7a9dd990450744d8d2394b8862ffa184e344d7164f"
+    }
+   ]
+  },
+  {
+   "id": "agebs",
+   "tipo": "vector",
+   "capas": [
+    "ageb"
+   ],
+   "minzoom": 7,
+   "maxzoom": 12,
+   "fuente": "INEGI: Censo 2020, DENUE 2026 y Marco Geoestadístico 2020",
+   "fecha": "2020 a 2026",
+   "licencia": "Términos de libre uso de la información del INEGI",
+   "archivos": [
+    {
+     "f": "agebs-1.pmtiles",
+     "b": [
+      -109.6875,
+      21.943046,
+      -104.0625,
+      27.059126
+     ],
+     "bytes": 1807357,
+     "sha256": "b0d54119b3f3c05aab43db0b8523b5a9308ec2d305d17ca81375301a2f8b525c"
     }
    ]
   }

@@ -29,3 +29,7 @@ Visor 3D de 25 ciudades de Sinaloa de día y de noche, mapa del estado por munic
 | Texturas | Poly Haven | CC0 |
 
 La presión del agua y la carga eléctrica por edificio son estimaciones calculadas, no mediciones de JUMAPAM ni de CFE. Los cálculos orientan; no sustituyen la memoria firmada, el avalúo ni la licencia.
+
+## Capas de planeación (25/planea-1 y planeb-1)
+
+Localidades rurales con servicios (Censo 2020), tiempos por carretera a hospitales y ciudades (Red Nacional de Caminos 2026 y DENUE 2026), terreno sujeto a inundación (Conjunto topográfico 1:50 000, 2026), laderas y costa baja (relieve 1:10 000), uso del suelo y vegetación serie VIII (2026), colonias (2026), agua, saneamiento y residuos (2025), todos del INEGI; áreas protegidas y ciclovías de OpenStreetMap vía Overture Maps (ODbL).

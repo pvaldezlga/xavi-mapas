@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "XAVI, ciudad y obra en un mismo mapa",
+  "short_name": "XAVI",
+  "description": "Visor urbano 3D de Sinaloa y herramientas de arquitectura, ingeniería y obra. Iniciativa académica independiente y gratuita.",
+  "lang": "es-MX",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#08338F",
+  "theme_color": "#08338F",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icono-mascara-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

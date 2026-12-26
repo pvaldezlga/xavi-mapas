@@ -1,0 +1,164 @@
+{
+ "municipio": "25006b",
+ "version": 2,
+ "capas": [
+  {
+   "id": "relieve",
+   "tipo": "raster-dem",
+   "encoding": "terrarium",
+   "minzoom": 9,
+   "maxzoom": 15,
+   "fuente": "INEGI, modelo digital de elevación de alta resolución, terreno, 5 m",
+   "fecha": "2023",
+   "licencia": "Términos de libre uso de la información del INEGI",
+   "archivos": [
+    {
+     "f": "relieve-1.pmtiles",
+     "b": [
+      -107.446289,
+      24.567108,
+      -107.336426,
+      24.617057
+     ],
+     "bytes": 835369,
+     "sha256": "2eb0ba15b1fc5aa77f8bb63bcc354315e955d64aaf0f7d8b7e3db7918c58c46e"
+    }
+   ]
+  },
+  {
+   "id": "edificios",
+   "tipo": "vector",
+   "capa": "edificios",
+   "minzoom": 13,
+   "maxzoom": 15,
+   "atribucion": "Edificios: Overture Maps Foundation, OpenStreetMap, Google, Microsoft; altura: Google Open Buildings 2.5D (2023) e INEGI (2015)",
+   "fuente": "Overture Maps 2026-12-16.0; altura de Google Open Buildings 2.5D Temporal, 2023, y de INEGI",
+   "fecha": "2023",
+   "licencia": "ODbL 1.0",
+   "conteo": {
+    "sin altura": 3911,
+    "Google": 9353,
+    "INEGI": 44
+   },
+   "archivos": [
+    {
+     "f": "edificios-1.pmtiles",
+     "b": [
+      -107.446289,
+      24.527135,
+      -107.358398,
+      24.647017
+     ],
+     "bytes": 519156,
+     "sha256": "33ba20d178ba77b981e4f88b9e75410b8c98cd027113d3b8829e3669b8369fdf"
+    }
+   ]
+  },
+  {
+   "id": "arboles",
+   "tipo": "vector",
+   "capa": "arboles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "fuente": "INEGI: superficie menos terreno",
+   "fecha": "",
+   "nota": "Posición aproximada; la especie no está identificada",
+   "licencia": "Términos de libre uso de la información del INEGI",
+   "archivos": [
+    {
+     "f": "arboles-1.pmtiles",
+     "b": [
+      -107.424316,
+      24.557116,
+      -107.358398,
+      24.627045
+     ],
+     "bytes": 14079,
+     "sha256": "d92e581a5e87f97c1c624d9cfb8dcd19b38b4c6d257d2fe797c0e4a41d47d740"
+    }
+   ]
+  },
+  {
+   "id": "expansion",
+   "tipo": "geojson",
+   "fuente": "Google Open Buildings 2.5D Temporal, 2016 y 2023",
+   "fecha": "2016 y 2023",
+   "licencia": "CC BY 4.0 u ODbL",
+   "resumen": {
+    "ha2016": 309.8,
+    "ha2023": 344.6,
+    "edif2016": 155.0,
+    "edif2023": 160.4
+   },
+   "archivos": [
+    {
+     "f": "expansion-1.json",
+     "b": [
+      -107.422,
+      24.565,
+      -107.366,
+      24.619999999999997
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aerea",
+   "tipo": "raster",
+   "minzoom": 10,
+   "maxzoom": 16,
+   "tam": 512,
+   "fuente": "Color: Copernicus Sentinel-2, 10 m, 28/11/2026. Detalle: ortofoto del INEGI 1:10 000, 1 m, 2005",
+   "fecha": "28/11/2026",
+   "nota": "Color real reciente. El trazo fino procede de una ortofoto más antigua, así que las construcciones nuevas se ven con menos detalle.",
+   "licencia": "Contiene datos modificados de Copernicus Sentinel 2026; INEGI, términos de libre uso",
+   "archivos": [
+    {
+     "f": "aerea-1.pmtiles",
+     "b": [
+      -107.578125,
+      24.527135,
+      -107.226562,
+      24.846565
+     ],
+     "bytes": 2690225,
+     "sha256": "dee788e98adef17b39a4890ec8843fdd0315a48ba471344dc8ca46698928546b"
+    }
+   ]
+  },
+  {
+   "id": "calor",
+   "tipo": "imagen",
+   "fuente": "Landsat 8, banda térmica 10, mediana de 6 escenas de abril a junio",
+   "fecha": "2016 a 2021",
+   "escenas": [
+    "20200517",
+    "20160522",
+    "20160420",
+    "20190515",
+    "20210418",
+    "20160404"
+   ],
+   "mediana": 36.2,
+   "licencia": "Dominio público, USGS",
+   "archivos": [
+    {
+     "f": "calor-1.webp",
+     "b": [
+      -107.422,
+      24.565,
+      -107.366,
+      24.619999999999997
+     ]
+    }
+   ]
+  }
+ ],
+ "nombre": "Costa Rica",
+ "caja": [
+  -107.422,
+  24.565,
+  -107.366,
+  24.619999999999997
+ ]
+}

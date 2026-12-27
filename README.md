@@ -33,3 +33,9 @@ La presión del agua y la carga eléctrica por edificio son estimaciones calcula
 ## Capas de planeación (25/planea-1 y planeb-1)
 
 Localidades rurales con servicios (Censo 2020), tiempos por carretera a hospitales y ciudades (Red Nacional de Caminos 2026 y DENUE 2026), terreno sujeto a inundación (Conjunto topográfico 1:50 000, 2026), laderas y costa baja (relieve 1:10 000), uso del suelo y vegetación serie VIII (2026), colonias (2026), agua, saneamiento y residuos (2025), todos del INEGI; áreas protegidas y ciclovías de OpenStreetMap vía Overture Maps (ODbL).
+
+## Agregado en 0.11.0
+
+- `<ciudad>/entorno.json`: ríos, lagos, puentes, parques, canchas, plazas y árboles de cada ciudad, de Overture Maps y OpenStreetMap (ODbL).
+- `25/clima.json`: temperatura mensual de enero de 2021 a diciembre de 2026 por municipio y ciudad. Contiene datos modificados del Servicio de Cambio Climático de Copernicus (ERA5).
+- `25/inundaciones.json`: lugares que informes oficiales, un artículo académico y notas de prensa citan como inundados o en riesgo, con fecha y enlace. La posición es el centro aproximado de la colonia o localidad y no marca hasta dónde llegó el agua. Lo que viene de prensa no es dato oficial.

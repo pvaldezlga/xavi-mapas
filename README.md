@@ -8,6 +8,7 @@ Visor 3D de 25 ciudades de Sinaloa de día y de noche, mapa del estado por munic
 - `25/`: mapa del estado. `25001/` a `25018b/`: paquete de cada ciudad, con clave INEGI del municipio. Fuentes, fechas y licencias en `catalogo.json`
 - `indice.json`: lista de paquetes
 - `texturas/`: fotografías de materiales
+- `piezas/`: modelos de cerca hechos en Blender, con texturas propias; se descargan solo al aproximarse. Geometría interpretada a partir de fotografías CC0 de Wikimedia Commons
 
 ## Fuentes y licencias
 

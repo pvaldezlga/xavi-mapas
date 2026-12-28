@@ -4,7 +4,7 @@ Ciudad y obra en un mismo mapa: eXploración, Arquitectura, Visor urbano e Ingen
 
 Visor 3D de 25 ciudades de Sinaloa de día y de noche, mapa del estado por municipio, indicadores urbanos, presión del agua, red eléctrica, reportes, paneles para arquitectos, constructores, estructuras, D.R.O. y valuadores, y carga de datos por Excel. Iniciativa académica independiente, gratuita y sin fines comerciales. No es un visor oficial y no sustituye la constancia de zonificación que expide el municipio.
 
-- `index.html`: aplicación, versión 0.14.1
+- `index.html`: aplicación, versión 0.15.0
 - `25/`: mapa del estado. `25001/` a `25018b/`: paquete de cada ciudad, con clave INEGI del municipio. Fuentes, fechas y licencias en `catalogo.json`
 - `indice.json`: lista de paquetes
 - `texturas/`: fotografías de materiales
@@ -40,6 +40,10 @@ Localidades rurales con servicios (Censo 2020), tiempos por carretera a hospital
 - `<ciudad>/entorno.json`: ríos, lagos, puentes, parques, canchas, plazas y árboles de cada ciudad, de Overture Maps y OpenStreetMap (ODbL).
 - `25/clima.json`: temperatura y sensación térmica mensual de enero de 2016 a diciembre de 2026 por municipio y ciudad. Contiene datos modificados del Servicio de Cambio Climático de Copernicus (ERA5).
 - `25/inundaciones.json`: lugares que informes oficiales, un artículo académico y notas de prensa citan como inundados o en riesgo, con fecha y enlace. La posición es el centro aproximado de la colonia o localidad y no marca hasta dónde llegó el agua. Lo que viene de prensa no es dato oficial.
+
+## Agregado en 0.15.0
+
+- `idioma-en.json`, `idioma-fr.json`, `idioma-pt.json`: textos de la aplicación en inglés, francés y portugués. La aplicación los descarga solo al elegir idioma.
 
 ## Agregado en 0.14.1
 

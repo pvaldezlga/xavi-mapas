@@ -4,7 +4,7 @@ Ciudad y obra en un mismo mapa: eXploración, Arquitectura, Visor urbano e Ingen
 
 Visor 3D de 25 ciudades de Sinaloa de día y de noche, mapa del estado por municipio, indicadores urbanos, presión del agua, red eléctrica, reportes, paneles para arquitectos, constructores, estructuras, D.R.O. y valuadores, y carga de datos por Excel. Iniciativa académica independiente, gratuita y sin fines comerciales. No es un visor oficial y no sustituye la constancia de zonificación que expide el municipio.
 
-- `index.html`: aplicación, versión 0.9.0
+- `index.html`: aplicación, versión 0.14.0
 - `25/`: mapa del estado. `25001/` a `25018b/`: paquete de cada ciudad, con clave INEGI del municipio. Fuentes, fechas y licencias en `catalogo.json`
 - `indice.json`: lista de paquetes
 - `texturas/`: fotografías de materiales
@@ -38,5 +38,11 @@ Localidades rurales con servicios (Censo 2020), tiempos por carretera a hospital
 ## Agregado en 0.11.0
 
 - `<ciudad>/entorno.json`: ríos, lagos, puentes, parques, canchas, plazas y árboles de cada ciudad, de Overture Maps y OpenStreetMap (ODbL).
-- `25/clima.json`: temperatura mensual de enero de 2021 a diciembre de 2026 por municipio y ciudad. Contiene datos modificados del Servicio de Cambio Climático de Copernicus (ERA5).
+- `25/clima.json`: temperatura y sensación térmica mensual de enero de 2016 a diciembre de 2026 por municipio y ciudad. Contiene datos modificados del Servicio de Cambio Climático de Copernicus (ERA5).
 - `25/inundaciones.json`: lugares que informes oficiales, un artículo académico y notas de prensa citan como inundados o en riesgo, con fecha y enlace. La posición es el centro aproximado de la colonia o localidad y no marca hasta dónde llegó el agua. Lo que viene de prensa no es dato oficial.
+
+## Agregado en 0.14.0
+
+- `25/suelos-1.webp` y `25/calicatas.json`: suelos, geología, pendiente y 174 calicatas de los 18 municipios. INEGI, edafología serie III (2024), geología serie I y topografía 1:50 000.
+- `25/ind-1.webp` a `ind-5.webp` e `industria.json`: malla de medio kilómetro con distancia a vías, energía, gas y puertos, pendiente, trabajo, agua tratada y radiación; parques industriales del CIT Sinaloa y polígono del Polo de Desarrollo de Topolobampo (DOF, 20 de marzo de 2026). Orienta; no certifica terreno disponible. Radiación: contiene datos modificados de Copernicus (ERA5).
+- `piezas/catcul`: Catedral de Culiacán, modelada a partir de fotografías de Edgar (CC BY-SA 4.0) y David Boté Estrada (CC BY-SA 2.0) en Wikimedia Commons; esta pieza se comparte con licencia CC BY-SA 4.0. `piezas/mochis`: Sagrado Corazón de Los Mochis, a partir de una fotografía CC0.
